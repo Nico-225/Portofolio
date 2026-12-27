@@ -1,6 +1,6 @@
 # Nicholas Ananda Khosasi · Hardware Portfolio
 
-Robotics engineering graduate (B.Eng. Automotive & Robotics Engineering, BINUS University, 2026, GPA 3.71) and Junior Researcher at BRIN. I take hardware from CAD to a working prototype: mechanical design, embedded control, and computer vision running on the device.
+Robotics engineering graduate (B.Eng. Automotive & Robotics Engineering, BINUS University, 2026, GPA 3.71) and Junior Researcher at BRIN until November 2026. I take hardware from CAD to a working prototype: mechanical design, embedded control, and computer vision running on the device.
 
 **View the portfolio:** open `index.html`, or visit the GitHub Pages link for this repository.
 
@@ -37,4 +37,4 @@ Figures come from the project posters and presentation decks. Company data from 
 
 - Email: nicholas.khosasi@binus.ac.id
 - LinkedIn: [linkedin.com/in/nicholas-khosasi-06662a1a3](https://www.linkedin.com/in/nicholas-khosasi-06662a1a3)
-- Available from January 2027
+- Available immediately
