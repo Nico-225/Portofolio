@@ -16,6 +16,7 @@ Robotics engineering graduate (B.Eng. Automotive & Robotics Engineering, BINUS U
 | 06 | **NRS digital form** (Omron internship, 2025) | Web app replacing a paper quality-assurance form | Individual | Role-based access, deadline tracking, defect dashboard |
 | 07 | **Zoe tree monitor** (2024) | Android app for tracking donated trees on the Cisadane riverbank | Team of six | QR-labelled trees with timestamped growth history |
 | 08 | **Card holder** (2023–2024) | ID card holder for a lanyard, 3D printed in PLA and PETG | Individual | Five versions, about 30% less volume than the first |
+| 09 | **Kandita** (2023) | IoT fish feeder for ponds | Mechanical design and 3D printing, team project | Registered copyright EC00202449863 (2024) |
 
 ## Skills
 

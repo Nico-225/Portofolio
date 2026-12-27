@@ -111,7 +111,7 @@ footer h2{font-size:24px;margin-bottom:12px}
   <div class="wrap">
     <p class="eyebrow">Hardware portfolio · 2023–2026</p>
     <h1>Nicholas Ananda Khosasi</h1>
-    <p class="lede">Robotics engineering graduate who takes hardware from CAD to a working prototype: mechanical design, embedded control, and computer vision that runs on the device. Eight projects follow, each with what was built and what was measured.</p>
+    <p class="lede">Robotics engineering graduate who takes hardware from CAD to a working prototype: mechanical design, embedded control, and computer vision that runs on the device. Nine projects follow, each with what was built and what was measured.</p>
     <dl class="facts">
       <div><dt>Degree</dt><dd>B.Eng. Automotive &amp; Robotics Engineering, BINUS University, 2026</dd></div>
       <div><dt>GPA</dt><dd>3.71 / 4.00</dd></div>
@@ -127,6 +127,7 @@ footer h2{font-size:24px;margin-bottom:12px}
       <a href="#nrs">06 NRS digital form</a>
       <a href="#zoe">07 Zoe tree monitor</a>
       <a href="#cardholder">08 Card holder</a>
+      <a href="#kandita">09 Kandita</a>
     </nav>
   </div>
 </header>
@@ -428,6 +429,52 @@ footer h2{font-size:24px;margin-bottom:12px}
     </figure>
   </section>
 
+  <section class="project" id="kandita">
+    <div class="figs">
+      <div class="pair">
+        <figure class="render">
+          <img src="img/kandita-machine.jpg" alt="CAD view of the feeder with two blue drums cut open on a slotted steel frame, white pipes joining below them, and a black three-blade spinner" width="340" height="425" loading="lazy">
+          <figcaption>The whole feeder, with both drums cut open.</figcaption>
+        </figure>
+        <figure class="render">
+          <img src="img/kandita-dosing.gif" alt="Animation: a blue six-vane wheel turns inside a square funnel" width="480" height="600" loading="lazy">
+          <figcaption>The dosing wheel turning in its funnel.</figcaption>
+        </figure>
+      </div>
+      <div class="pair">
+        <figure class="render">
+          <img src="img/kandita-parts.jpg" alt="Exploded CAD view of the dosing unit: motor plate, six-vane wheel, funnel and angled pipe connector" width="800" height="1000" loading="lazy">
+          <figcaption>Dosing unit: motor plate, wheel, funnel and pipe connector.</figcaption>
+        </figure>
+        <figure class="render">
+          <img src="img/kandita-spinner.jpg" alt="CAD render of a six-blade spinner with one blue blade pulled out of its slot in the hub" width="800" height="1000" loading="lazy">
+          <figcaption>A six-blade spinner. Each blade slides into the hub.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="block">
+      <p class="no">09 · Team project · 2023</p>
+      <h2>Kandita</h2>
+      <p class="sub">An IoT fish feeder for ponds</p>
+      <p>Kandita measures out feed and spreads it over a pond, and it can be controlled remotely.</p>
+      <p>I did the mechanical design and the 3D printing. My teammates did the rest.</p>
+      <h3>Build</h3>
+      <table class="spec">
+        <tr><th>Feed</th><td>two drums, each with its own dosing unit</td></tr>
+        <tr><th>Dosing wheel</th><td>six vanes, 67.5 mm across, turned by a stepper motor</td></tr>
+        <tr><th>Spinner</th><td>driven by a DC motor</td></tr>
+        <tr><th>Registered</th><td>copyright EC00202449863 (2024), seven creators, held by Yayasan Bina Nusantara</td></tr>
+      </table>
+      <h3>How it works</h3>
+      <ul>
+        <li>A funnel sits under each drum. The wheel inside it turns to let the feed through in portions.</li>
+        <li>Both funnels feed one pipe, which ends above the spinner that throws the feed.</li>
+        <li>On the six-blade spinner, every blade is a separate print that slides into its own slot in the hub. The last assembly uses three blades.</li>
+      </ul>
+      <ul class="tags"><li>Autodesk Inventor</li><li>3D printing</li><li>Stepper motor</li></ul>
+    </div>
+  </section>
+
 </main>
 
 <footer class="wrap">
@@ -437,7 +484,7 @@ footer h2{font-size:24px;margin-bottom:12px}
     <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/nicholas-khosasi-06662a1a3">linkedin.com/in/nicholas-khosasi-06662a1a3</a></dd></div>
     <div><dt>Available</dt><dd>Immediately</dd></div>
   </dl>
-  <p class="note">Figures come from the project posters and presentation decks; the card holder’s sizes come from its CAD model. GUNGNIR, the NRS form and the card holder were individual projects. On AEGIS and AMeC-OReg I built the physical systems; the other projects were team work.</p>
+  <p class="note">Figures come from the project posters and presentation decks; the card holder’s and Kandita’s sizes come from their CAD models. GUNGNIR, the NRS form and the card holder were individual projects. On AEGIS and AMeC-OReg I built the physical systems, and on Kandita I did the design and 3D printing; the other projects were team work.</p>
 </footer>
 </body>
 </html>
