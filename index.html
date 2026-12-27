@@ -137,16 +137,26 @@ footer h2{font-size:24px;margin-bottom:12px}
   <section class="project" id="gungnir">
     <div class="figs">
       <figure>
-        <img src="img/gungnir-gantry.jpg" alt="CAD model of an aluminium-extrusion planar gantry carrying two stepper motors and a camera carriage above a model forearm" width="880" height="424">
-        <figcaption>CAD assembly: four-stepper planar gantry over the forearm, with the near-infrared camera rig on the carriage.</figcaption>
+        <img src="img/gungnir-overview.jpg" alt="CAD render of the gantry over a forearm, with labels for the beam motors, camera mount, Raspberry Pi 5 and needle drive" width="1760" height="1160">
+        <figcaption>The gantry over a forearm. The needle drive is in blue.</figcaption>
       </figure>
       <figure>
-        <img src="img/gungnir-motion.gif" alt="CAD animation: a forearm slides under the gantry frame, then the carriage moves across to the target point" width="720" height="392" loading="lazy">
-        <figcaption>CAD animation: the arm goes in, then the gantry moves to the target. Gantry plates: OpenBuilds ACRO, 3D model by <a href="https://www.thingiverse.com/thing:2570805">ThothLoki on Thingiverse</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>).</figcaption>
+        <img src="img/gungnir-moving.gif" alt="Animation: the beam moves along the frame, then the carriage moves along the beam until the needle drive is over the forearm" width="720" height="475" loading="lazy">
+        <figcaption>First the beam moves, then the carriage, until the needle drive is over the target.</figcaption>
       </figure>
+      <div class="pair">
+        <figure class="render">
+          <img src="img/gungnir-needle.gif" alt="Animation: a blue toothed slide moves forward and down at a shallow angle above the forearm" width="480" height="600" loading="lazy">
+          <figcaption>The needle slide moving forward, 15° below level.</figcaption>
+        </figure>
+        <figure class="render">
+          <img src="img/gungnir-parts.jpg" alt="Exploded CAD view of the carriage: two plates, four wheels, two stepper motors and the blue needle drive" width="800" height="1000" loading="lazy">
+          <figcaption>Carriage parts: two plates, four wheels, two motors and the needle drive.</figcaption>
+        </figure>
+      </div>
       <figure>
         <img src="img/gungnir-figures.jpg" alt="Three figures: a diagram of near-infrared light absorbed by a vein under the skin, a stress simulation of the gantry frame, and a near-infrared image of a forearm with the detected vein and target point marked" width="858" height="252">
-        <figcaption>Left to right: how near-infrared light shows a vein, stress analysis of the frame, and a detected vein with the chosen injection point.</figcaption>
+        <figcaption>Left to right: how near-infrared light shows a vein, stress analysis of the frame, and a detected vein with the chosen injection point. Gantry plates in the CAD: based on OpenBuilds ACRO, 3D model by <a href="https://www.thingiverse.com/thing:2570805">ThothLoki on Thingiverse</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>), with the carriage plates modified.</figcaption>
       </figure>
     </div>
     <div class="block">
@@ -165,6 +175,7 @@ footer h2{font-size:24px;margin-bottom:12px}
       <h3>How it works</h3>
       <ul>
         <li>U-Net with a MobileNetV2 encoder segments the vein, followed by CLAHE, Hessian ridge detection and skeletonization to pick the injection point.</li>
+        <li>Two stepper motors move the beam, one moves the carriage along it, and one drives the needle.</li>
         <li>Four NEMA 17 steppers drive the gantry through inverse and forward kinematics with an overdamped PID controller.</li>
         <li>The frame was checked with stress analysis in Autodesk Inventor before building.</li>
       </ul>
