@@ -79,6 +79,10 @@ figcaption{font-size:13.5px;color:var(--muted);padding:9px 12px;border-top:1px s
 .pair figure img{flex:1;object-fit:contain;background:#fff;max-height:340px}
 .pair figure.dark img{background:#000}
 .pair figure.app img{background:#211d18;padding:10px 0}
+.pair figure.render img{background:#22252b;object-fit:cover;max-height:none}
+.project > .wide{order:3;grid-column:1 / -1;min-width:0}
+.scroll{overflow-x:auto}
+.scroll img{min-width:820px}
 
 footer{padding:36px 0 64px}
 footer h2{font-size:24px;margin-bottom:12px}
@@ -104,7 +108,7 @@ footer h2{font-size:24px;margin-bottom:12px}
   <div class="wrap">
     <p class="eyebrow">Hardware portfolio · 2023–2026</p>
     <h1>Nicholas Ananda Khosasi</h1>
-    <p class="lede">Robotics engineering graduate who takes hardware from CAD to a working prototype: mechanical design, embedded control, and computer vision that runs on the device. Seven projects follow, each with what was built and what was measured.</p>
+    <p class="lede">Robotics engineering graduate who takes hardware from CAD to a working prototype: mechanical design, embedded control, and computer vision that runs on the device. Eight projects follow, each with what was built and what was measured.</p>
     <dl class="facts">
       <div><dt>Degree</dt><dd>B.Eng. Automotive &amp; Robotics Engineering, BINUS University, 2026</dd></div>
       <div><dt>GPA</dt><dd>3.71 / 4.00</dd></div>
@@ -119,6 +123,7 @@ footer h2{font-size:24px;margin-bottom:12px}
       <a href="#hivesprout">05 HiveSprout</a>
       <a href="#nrs">06 NRS digital form</a>
       <a href="#zoe">07 Zoe tree monitor</a>
+      <a href="#cardholder">08 Card holder</a>
     </nav>
   </div>
 </header>
@@ -130,6 +135,10 @@ footer h2{font-size:24px;margin-bottom:12px}
       <figure>
         <img src="img/gungnir-gantry.jpg" alt="CAD model of an aluminium-extrusion planar gantry carrying two stepper motors and a camera carriage above a model forearm" width="880" height="424">
         <figcaption>CAD assembly: four-stepper planar gantry over the forearm, with the near-infrared camera rig on the carriage.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/gungnir-motion.gif" alt="CAD animation: a forearm slides under the gantry frame, then the carriage moves across to the target point" width="720" height="392" loading="lazy">
+        <figcaption>CAD animation: the arm goes in, then the gantry moves to the target. Gantry plates: OpenBuilds ACRO, 3D model by <a href="https://www.thingiverse.com/thing:2570805">ThothLoki on Thingiverse</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY</a>).</figcaption>
       </figure>
       <figure>
         <img src="img/gungnir-figures.jpg" alt="Three figures: a diagram of near-infrared light absorbed by a vein under the skin, a stress simulation of the gantry frame, and a near-infrared image of a forearm with the detected vein and target point marked" width="858" height="252">
@@ -344,6 +353,54 @@ footer h2{font-size:24px;margin-bottom:12px}
     </div>
   </section>
 
+  <section class="project" id="cardholder">
+    <div class="figs">
+      <div class="pair">
+        <figure class="render">
+          <img src="img/cardholder-front.jpg" alt="CAD render of a light grey card holder with a lanyard slot on top and a blue ID card held behind two angled front arms" width="800" height="1000" loading="lazy">
+          <figcaption>Final version, with a blank card in it.</figcaption>
+        </figure>
+        <figure class="render">
+          <img src="img/cardholder-card-in.gif" alt="Animation: a card slides in over the top edge and down behind the two arms, then the holder turns once" width="480" height="600" loading="lazy">
+          <figcaption>The card goes in over the top edge.</figcaption>
+        </figure>
+      </div>
+      <figure>
+        <img src="img/cardholder-both-sides.jpg" alt="CAD render of the empty card holder from the front and from the back, with two openings in the back behind the arms" width="1300" height="845" loading="lazy">
+        <figcaption>Front and back. The back is open right behind the arms.</figcaption>
+      </figure>
+    </div>
+    <div class="block">
+      <p class="no">08 · Personal project · 2023–2024</p>
+      <h2>Card holder</h2>
+      <p class="sub">An ID card holder for a lanyard, in five versions</p>
+      <p>A holder that keeps one ID card on a lanyard. You can read the card from the front and take it out without tools.</p>
+      <h3>Build</h3>
+      <table class="spec">
+        <tr><th>Size</th><td>100 x 60 x 5 mm</td></tr>
+        <tr><th>Fits</th><td>one standard card, 85.6 x 54 mm</td></tr>
+        <tr><th>Slot</th><td>2.25 mm</td></tr>
+        <tr><th>Material</th><td>PLA and PETG, 3D printed</td></tr>
+        <tr><th>Volume</th><td>15.3 to 10.8 cm³ from version 1 to 5, about 30% less</td></tr>
+      </table>
+      <h3>How it works</h3>
+      <ul>
+        <li>The card goes in at an angle over the top edge, slides down behind two arms and drops flat. The top edge then keeps it from sliding out.</li>
+        <li>The sides are open in the middle, so you can grip the card and lift it.</li>
+        <li>It is printed as one part, with no screws or glue. The back is open right behind the arms, so support material can come out from behind.</li>
+      </ul>
+      <ul class="tags"><li>Autodesk Inventor</li><li>3D printing</li><li>PLA</li><li>PETG</li></ul>
+    </div>
+    <figure class="wide">
+      <div class="scroll"><a href="img/cardholder-sizes.jpg"><img src="img/cardholder-sizes.jpg" alt="Front view, back view and cross-section of the card holder with its main sizes in millimetres" width="2400" height="963" loading="lazy"></a></div>
+      <figcaption>Front, back and a cut through the arms. Sizes in mm.</figcaption>
+    </figure>
+    <figure class="wide">
+      <div class="scroll"><a href="img/cardholder-versions.jpg"><img src="img/cardholder-versions.jpg" alt="Five versions of the card holder side by side, from October 2023 to November 2024, with the size, volume and main change of each" width="2200" height="1180" loading="lazy"></a></div>
+      <figcaption>Five versions, October 2023 to November 2024. Versions 2 and 3 had a cut-out back; version 4 went back to a solid one.</figcaption>
+    </figure>
+  </section>
+
 </main>
 
 <footer class="wrap">
@@ -353,7 +410,7 @@ footer h2{font-size:24px;margin-bottom:12px}
     <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/nicholas-khosasi-06662a1a3">linkedin.com/in/nicholas-khosasi-06662a1a3</a></dd></div>
     <div><dt>Available</dt><dd>From January 2027</dd></div>
   </dl>
-  <p class="note">Figures come from the project posters and presentation decks. GUNGNIR and the NRS form were individual projects. On AEGIS and AMeC-OReg I built the physical systems; the other projects were team work.</p>
+  <p class="note">Figures come from the project posters and presentation decks; the card holder’s sizes come from its CAD model. GUNGNIR, the NRS form and the card holder were individual projects. On AEGIS and AMeC-OReg I built the physical systems; the other projects were team work.</p>
 </footer>
 </body>
 </html>

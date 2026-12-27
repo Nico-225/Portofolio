@@ -15,6 +15,7 @@ Robotics engineering graduate (B.Eng. Automotive & Robotics Engineering, BINUS U
 | 05 | **HiveSprout** (2023–2025) | Modular smart pot with automatic watering and leaf-disease detection | Team project | 76.1% accuracy across 5 leaf classes |
 | 06 | **NRS digital form** (Omron internship, 2025) | Web app replacing a paper quality-assurance form | Individual | Role-based access, deadline tracking, defect dashboard |
 | 07 | **Zoe tree monitor** (2024) | Android app for tracking donated trees on the Cisadane riverbank | Team of six | QR-labelled trees with timestamped growth history |
+| 08 | **Card holder** (2023–2024) | ID card holder for a lanyard, 3D printed in PLA and PETG | Individual | Five versions, about 30% less volume than the first |
 
 ## Skills
 
