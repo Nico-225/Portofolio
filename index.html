@@ -82,6 +82,8 @@ figcaption{font-size:13.5px;color:var(--muted);padding:9px 12px;border-top:1px s
 .pair figure.render img{background:#22252b;object-fit:cover;max-height:none}
 .project > .wide{order:3;grid-column:1 / -1;min-width:0}
 .scroll{overflow-x:auto}
+.quad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.quad img{aspect-ratio:4 / 5;object-fit:cover;background:#22252b}
 .scroll img{min-width:820px}
 
 footer{padding:36px 0 64px}
@@ -96,6 +98,7 @@ footer h2{font-size:24px;margin-bottom:12px}
   .project{grid-template-columns:1fr;gap:22px;padding:36px 0}
   .project > .block{order:1}
   .project > .figs{order:2}
+  .quad{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:460px){
   .pair{grid-template-columns:1fr}
@@ -172,7 +175,7 @@ footer h2{font-size:24px;margin-bottom:12px}
     <div class="figs">
       <figure>
         <img src="img/aegis-device.jpg" alt="Grey 3D-printed AEGIS enclosure with a curved finger slot over the sensor and an AEGIS nameplate" width="426" height="214">
-        <figcaption>The AEGIS device: printed enclosure with the finger slot over the PPG sensor.</figcaption>
+        <figcaption>The housing used in the project: printed enclosure with the finger slot over the PPG sensor.</figcaption>
       </figure>
       <figure>
         <img src="img/aegis-results.jpg" alt="Bar charts comparing lab values with device estimates for glucose, cholesterol, uric acid, systolic and diastolic pressure across seven hold-out subjects" width="700" height="440">
@@ -197,7 +200,31 @@ footer h2{font-size:24px;margin-bottom:12px}
         <li>ESP32 with an infrared and red PPG sensor in a 3D-printed housing.</li>
         <li>The readings feed an AutoML estimation pipeline calibrated in the field.</li>
       </ul>
+      <h3>Compact housing, 2026</h3>
+      <ul>
+        <li>I redesigned the housing so the parts stack: battery at the bottom, electronics in the middle, finger recess on top. It is 56 x 32.5 mm, and 35.4 mm high with the lid open.</li>
+        <li>The hinged lid carries the display. A tapered block under it holds the finger down and keeps room light off the sensor.</li>
+        <li>Four M3 screws hold it together. The nuts sit in hexagonal pockets, so they don’t turn.</li>
+      </ul>
       <ul class="tags"><li>ESP32</li><li>PPG sensor</li><li>CAD</li><li>3D printing</li></ul>
+    </div>
+    <div class="wide quad">
+      <figure>
+        <img src="img/aegis-compact-closed.jpg" alt="White 3D-printed compact AEGIS housing with a small display in its lid" width="560" height="700" loading="lazy">
+        <figcaption>Compact housing, printed.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/aegis-compact-open.jpg" alt="The compact housing seen from the hinge end, with the lid lifted and two small springs under it" width="560" height="700" loading="lazy">
+        <figcaption>Lid lifted, with its two springs.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/aegis-compact-parts.jpg" alt="Exploded CAD view of the five printed parts, from the battery section up to the display lid" width="800" height="1000" loading="lazy">
+        <figcaption>The five printed parts.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/aegis-compact-turning.gif" alt="Animation: the exploded view of the five parts turns once" width="480" height="600" loading="lazy">
+        <figcaption>The same parts, turning.</figcaption>
+      </figure>
     </div>
   </section>
 
